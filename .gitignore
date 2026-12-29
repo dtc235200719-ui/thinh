@@ -1,0 +1,17 @@
+# Bảo mật: tuyệt đối KHÔNG đẩy key & dữ liệu người dùng lên GitHub
+.env
+.env.*
+!.env.example
+.data/
+
+# Thư viện & file build sinh tự động
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# File hệ thống
+.DS_Store
+Thumbs.db
